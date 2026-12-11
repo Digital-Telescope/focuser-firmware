@@ -72,11 +72,17 @@
 #define Y_HOME_DIR                               -1
 #define Z_HOME_DIR                               -1
 #define I_HOME_DIR                               -1
-#define HOMING_FEEDRATE_MM_M                     { (2*60), (2*60), (2*60), (2*60) }
+#define HOMING_FEEDRATE_MM_M                     { 60, 60, 60, 60 }
 #define HOMING_BUMP_DIVISOR                      { 20, 20, 20, 20 }
-#define HOMING_BUMP_MM                           { 0.5, 0.5, 0.5, 0.5 }
+#define HOMING_BUMP_MM                           { 0, 0, 0, 0 }
 #define HOMING_BACKOFF_POST_MM                   { 2, 2, 2, 2 }
 #define VALIDATE_HOMING_ENDSTOPS
+
+#define SENSORLESS_HOMING
+#define X_STALL_SENSITIVITY  100
+#define Y_STALL_SENSITIVITY  100
+#define Z_STALL_SENSITIVITY  100
+#define I_STALL_SENSITIVITY  100
 
 //
 // Motion
